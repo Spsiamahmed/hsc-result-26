@@ -1,0 +1,16 @@
+{
+  "name": "HSC Result 26",
+  "short_name": "HSC Result 26",
+  "description": "HSC Result 2026 guide for Bangladesh students.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2563EB",
+  "icons": [
+    {
+      "src": "images/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
